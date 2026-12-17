@@ -2,7 +2,7 @@
 FORM_EXP = "https://docs.google.com/forms/d/e/1FAIpQLScEUV7PgqfAqNGMxMbVFtqEJDz9z2XmMI4rwjwBFpkCWktYZA/viewform"
 FORM_BUY = "https://docs.google.com/forms/d/e/1FAIpQLScpg9Q_mOhmJunLo6QLfyz0WSfNGh3GLwMVwG9OVW15jUWq3g/viewform"
 FORM_AS  = "https://docs.google.com/forms/d/e/1FAIpQLSeM28R0FSPWgSs4hOVzs38v_CbsgSQOBelEFMiYg9fz6sAhbQ/viewform"
-VER = "20261217i"
+VER = "20261217j"
 MENU = [("about","회사소개"),("product","제품소개"),("technology","핵심기술"),("experience","체험안내"),("partnership","사업제휴"),("media","미디어"),("support","고객지원")]
 
 def head(title, desc, on_about):
@@ -38,16 +38,18 @@ def head(title, desc, on_about):
 FOOT = '''<footer class="ft">
   <div class="wrap">
     <div class="top">
-      <div class="co">
-        <b>주식회사 펑 PUNG Co., Ltd.</b>
-        <p>M. <a href="tel:010-3956-2370">010-3956-2370</a> | <a href="tel:010-8797-5250">010-8797-5250</a></p>
+      <div class="left">
+        <div class="co">
+          <b>주식회사 펑 PUNG Co., Ltd.</b>
+          <p>M. <a href="tel:010-3956-2370">010-3956-2370</a> | <a href="tel:010-8797-5250">010-8797-5250</a></p>
+        </div>
+        <div class="slogan en">Ride the Wave,<br>Live the Moment.</div>
       </div>
-      <div>
+      <div class="right">
         <div class="meta">대표 : 전승택, 김상연<br>사업자등록번호 : 354-86-03757<br><span style="white-space:nowrap">통신판매업 : 2024-강원양양-0027호</span><br>주소 : (25003) 강원특별자치도 양양군<br>강현면 동해대로 3337-1, 1층<br>F. 0508-943-0099<br>E. <a href="mailto:11kingdom@naver.com">11kingdom@naver.com</a></div>
         <div class="links"><a href="privacy.html">개인정보처리방침</a><br><a href="https://blog.naver.com/11kingdom" target="_blank" rel="noopener">블로그</a> | <a href="https://www.instagram.com/isurfair" target="_blank" rel="noopener">인스타그램</a></div>
       </div>
     </div>
-    <div class="slogan en">Ride the Wave,<br>Live the Moment.</div>
     <div class="copy">© PUNG Co., Ltd. All rights reserved.</div>
   </div>
 </footer>

@@ -46,7 +46,7 @@ window.addEventListener('load', function(){
 (function(){
   var sel = ['.block img','.block .txt','.band .in','.phead>*','.about-body .pung','.about-body .label','.about-body h2','.about-body p','.mission','.certs .top','.cert',
     '.howto .label','.howto h2','.step','.stat','.bagimg','.spec-img','.spec-txt','.tcard','.tech .more','.rides img',
-    '.pair img','.info .head','.faq .head','.itable','.info .foot','.news figure','.faq .qa','.faq .manual','.ft .top','.ft .slogan'].join(',');
+    '.pair img','.info .head','.faq .head','.itable','.info .foot','.news figure','.faq .qa','.faq .manual','.ft .top'].join(',');
   var els = [].slice.call(document.querySelectorAll(sel));
   if (!('IntersectionObserver' in window)) return;
   var io = new IntersectionObserver(function(es){
