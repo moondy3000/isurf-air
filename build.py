@@ -2,7 +2,7 @@
 FORM_EXP = "https://docs.google.com/forms/d/e/1FAIpQLScEUV7PgqfAqNGMxMbVFtqEJDz9z2XmMI4rwjwBFpkCWktYZA/viewform"
 FORM_BUY = "https://docs.google.com/forms/d/e/1FAIpQLScpg9Q_mOhmJunLo6QLfyz0WSfNGh3GLwMVwG9OVW15jUWq3g/viewform"
 FORM_AS  = "https://docs.google.com/forms/d/e/1FAIpQLSeM28R0FSPWgSs4hOVzs38v_CbsgSQOBelEFMiYg9fz6sAhbQ/viewform"
-VER = "20261217l"
+VER = "20261217m"
 MENU = [("about","회사소개"),("product","제품소개"),("technology","핵심기술"),("experience","체험안내"),("partnership","사업제휴"),("media","미디어"),("support","고객지원")]
 
 def head(title, desc, on_about):
