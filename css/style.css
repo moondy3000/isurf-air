@@ -239,7 +239,7 @@ main{padding-top:var(--header)}
 .ft .meta{font-size:13px;color:#8e8e8e;line-height:1.75}
 .ft .links{margin-top:18px;font-size:13px;font-weight:700;line-height:2}
 .ft .links a:hover{color:var(--orange)}
-.ft .slogan{font-size:clamp(36px,5vw,56px);font-weight:700;line-height:1.15;margin-bottom:-6px}
+.ft .slogan{font-size:clamp(36px,5vw,56px);font-weight:700;line-height:1.15;margin-bottom:-18px}
 .ft .copy{font-size:12px;color:#8e8e8e;margin-top:24px}
 @media (max-width:767px){.ft{padding:60px 0 40px}.ft .top{flex-direction:column;gap:30px}.ft .left{gap:30px}.ft .co p{font-size:15px}.ft .right{order:0}.ft .slogan{order:2}}
 .totop{border-color:#333}
