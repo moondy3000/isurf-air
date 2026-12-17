@@ -38,6 +38,6 @@
 window.addEventListener('load', function(){
   if (location.hash) {
     var t = document.getElementById(location.hash.slice(1));
-    if (t) setTimeout(function(){ t.scrollIntoView({behavior:'auto'}); }, 50);
+    if (t) setTimeout(function(){ t.scrollIntoView({behavior:'instant'}); }, 50);
   }
 });
