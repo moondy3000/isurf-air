@@ -44,7 +44,7 @@ window.addEventListener('load', function(){
 
 // 스크롤하면 글·사진이 아래에서 위로 나타나는 효과
 (function(){
-  var sel = ['.block img','.block .txt','.band .in','.phead>*','.about-body .pung','.about-body .label','.about-body h2','.about-body p','.mission','.certs h3','.cert',
+  var sel = ['.block img','.block .txt','.band .in','.phead>*','.about-body .pung','.about-body .label','.about-body h2','.about-body p','.mission','.certs .top','.cert',
     '.howto .label','.howto h2','.step','.stat','.bagimg','.spec-img','.spec-txt','.tcard','.tech .more','.rides img',
     '.pair img','.info .head','.faq .head','.itable','.info .foot','.news figure','.faq .qa','.faq .manual','.ft .top','.ft .slogan'].join(',');
   var els = [].slice.call(document.querySelectorAll(sel));
@@ -65,4 +65,13 @@ window.addEventListener('load', function(){
       [].slice.call(box.children).forEach(function(c,i){ c.style.transitionDelay = (i*0.12)+'s'; });
     });
   });
+})();
+
+// 인증·수상 넘기기 버튼
+(function(){
+  var list = document.querySelector('.cert-list'); if (!list) return;
+  var step = function(){ var c = list.querySelector('.cert'); return c ? c.offsetWidth + 20 : 300; };
+  var pv = document.querySelector('.cs-prev'), nx = document.querySelector('.cs-next');
+  if (pv) pv.addEventListener('click', function(){ list.scrollBy({left:-step(), behavior:'smooth'}); });
+  if (nx) nx.addEventListener('click', function(){ list.scrollBy({left: step(), behavior:'smooth'}); });
 })();
