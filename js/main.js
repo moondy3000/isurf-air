@@ -1,0 +1,35 @@
+(function(){
+  var body = document.body;
+  // 모바일 메뉴
+  var mb = document.querySelector('.menu-btn');
+  if (mb) mb.addEventListener('click', function(){ body.classList.toggle('menu-open'); });
+  document.querySelectorAll('.hd nav a').forEach(function(a){
+    a.addEventListener('click', function(){ body.classList.remove('menu-open'); });
+  });
+
+  // 맨 위로 버튼
+  var top = document.querySelector('.totop');
+  if (top) {
+    top.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+    window.addEventListener('scroll', function(){ top.classList.toggle('show', window.scrollY > 500); }, {passive:true});
+  }
+
+  // 지금 보고 있는 메뉴에 밑줄
+  var links = [].slice.call(document.querySelectorAll('.hd nav a[data-sec]'));
+  var secs = links.map(function(a){ return document.getElementById(a.dataset.sec); }).filter(Boolean);
+  if (secs.length) {
+    var mark = function(){
+      var y = window.scrollY + window.innerHeight * 0.35, cur = null;
+      secs.forEach(function(s){ if (s.offsetTop <= y) cur = s.id; });
+      links.forEach(function(a){ a.classList.toggle('on', a.dataset.sec === cur); });
+    };
+    window.addEventListener('scroll', mark, {passive:true}); mark();
+  }
+
+  // 첫 화면 영상: 휴대폰은 작은 파일
+  var v = document.querySelector('.hero video');
+  if (v) {
+    var src = window.innerWidth < 768 ? v.dataset.mobile : v.dataset.pc;
+    v.src = src; v.muted = true; v.play && v.play().catch(function(){});
+  }
+})();
