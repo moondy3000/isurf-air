@@ -33,3 +33,11 @@
     v.src = src; v.muted = true; v.play && v.play().catch(function(){});
   }
 })();
+
+// 주소에 #메뉴가 붙어 들어오면, 사진이 다 자리 잡은 뒤 그 위치로 다시 이동
+window.addEventListener('load', function(){
+  if (location.hash) {
+    var t = document.getElementById(location.hash.slice(1));
+    if (t) setTimeout(function(){ t.scrollIntoView({behavior:'auto'}); }, 50);
+  }
+});
