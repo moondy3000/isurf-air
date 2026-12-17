@@ -41,3 +41,28 @@ window.addEventListener('load', function(){
     if (t) setTimeout(function(){ t.scrollIntoView({behavior:'instant'}); }, 50);
   }
 });
+
+// 스크롤하면 글·사진이 아래에서 위로 나타나는 효과
+(function(){
+  var sel = ['.block img','.block .txt','.band .in','.phead>*','.about-body .pung','.about-body .label','.about-body h2','.about-body p','.mission','.certs h3','.cert',
+    '.howto .label','.howto h2','.step','.stat','.bagimg','.spec-img','.spec .wrap>div:last-child','.tcard','.tech .more','.rides img',
+    '.pair img','.info .head','.row','.info .foot','.news figure','.faq details','.faq .manual','.ft .top','.ft .slogan'].join(',');
+  var els = [].slice.call(document.querySelectorAll(sel));
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){
+    // 이미 화면 안에 있는 것은 바로 보이게
+    var r = el.getBoundingClientRect();
+    el.classList.add('rv');
+    if (r.top < window.innerHeight * 0.92 && r.bottom > 0) { requestAnimationFrame(function(){ el.classList.add('in'); }); }
+    else io.observe(el);
+  });
+  // 같은 줄에 있는 것들은 살짝 시차를 두고
+  ['.steps','.cert-list','.tech-list','.rides','.stats','.pair .wrap','.news'].forEach(function(g){
+    document.querySelectorAll(g).forEach(function(box){
+      [].slice.call(box.children).forEach(function(c,i){ c.style.transitionDelay = (i*0.12)+'s'; });
+    });
+  });
+})();
