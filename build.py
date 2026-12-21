@@ -14,6 +14,7 @@ def head(title, desc, on_about):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta name="naver-site-verification" content="cd23968c2166a4ed65205a2f71c1a755c491abff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
